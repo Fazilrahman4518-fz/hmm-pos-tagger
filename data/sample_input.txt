@@ -1,0 +1,1 @@
+PYTHONPATH=. python -m hmm_tagger.cli --corpus data/corpus.json --text "the dog eats fish" --smoothing 1

@@ -1,0 +1,7 @@
+[
+  [["the", "DET"], ["cat", "NOUN"], ["runs", "VERB"]],
+  [["the", "DET"], ["dog", "NOUN"], ["runs", "VERB"]],
+  [["a", "DET"], ["dog", "NOUN"], ["eats", "VERB"], ["food", "NOUN"]],
+  [["a", "DET"], ["cat", "NOUN"], ["eats", "VERB"], ["fish", "NOUN"]],
+  [["birds", "NOUN"], ["eat", "VERB"], ["the", "DET"], ["food", "NOUN"]]
+]
